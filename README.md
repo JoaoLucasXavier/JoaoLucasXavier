@@ -1,6 +1,8 @@
-# Olá, eu sou o João Lucas Xavier 👋
+# João Lucas Xavier
 
-**Desenvolvedor Full Stack Sênior** · **AWS Certified Cloud Practitioner** · Brasília-DF
+### Desenvolvedor Full Stack · +6 anos construindo sistemas críticos com Node.js, React, PHP e AWS
+
+📍 Brasília-DF · ☁️ Certificado AWS · 🎓 Pós-graduado em Arquitetura e Projetos de Cloud Computing
 
 Construo e modernizo sistemas críticos, plataformas SaaS e soluções corporativas para o setor privado e para instituições governamentais. Meu foco é desenhar arquiteturas resilientes, desenvolver APIs RESTful de alta performance e criar interfaces modernas, sempre com boas práticas de engenharia: **SOLID**, **Clean Code**, **Design Patterns**, **testes automatizados** e **CI/CD**.
 
@@ -70,9 +72,8 @@ Construo e modernizo sistemas críticos, plataformas SaaS e soluções corporati
 | [user-login-node-sequelize-react-mui](https://github.com/JoaoLucasXavier/user-login-node-sequelize-react-mui) | Autenticação full stack com Material UI | Node.js, Sequelize, PostgreSQL, React, MUI |
 | [ambiente-desenvolvimento-docker-...](https://github.com/JoaoLucasXavier/ambiente-desenvolvimento-docker-com-docker-compose-mysql-phpmyadmin-e-redis) | Ambiente Laravel containerizado | Docker Compose, Nginx, PHP-FPM, MySQL, Redis |
 
-## 🎓 Formação e certificações
+## 🎓 Formação
 
-- **AWS Certified Cloud Practitioner**
 - **Pós-graduação em Arquitetura e Projetos de Cloud Computing**, Estácio (2022–2023)
 - **Tecnólogo em Análise e Desenvolvimento de Sistemas**, Estácio (2017–2019)
 
