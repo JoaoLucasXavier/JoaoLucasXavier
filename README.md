@@ -1,12 +1,24 @@
 # João Lucas Xavier
 
-### Desenvolvedor Full Stack · +6 anos construindo sistemas críticos com Node.js, React, PHP e AWS
+### Desenvolvedor Full Stack | Full Stack Developer
 
 📍 Brasília-DF · ☁️ Certificado AWS · 🎓 Pós-graduado em Arquitetura e Projetos de Cloud Computing
 
-Construo e modernizo sistemas críticos, plataformas SaaS e soluções corporativas para o setor privado e para instituições governamentais. Meu foco é desenhar arquiteturas resilientes, desenvolver APIs RESTful de alta performance e criar interfaces modernas, sempre com boas práticas de engenharia: **SOLID**, **Clean Code**, **Design Patterns**, **testes automatizados** e **CI/CD**.
+Desenvolvedor Full Stack com **mais de 5 anos de experiência** criando e evoluindo sistemas críticos para o **governo federal** e **grandes empresas**, como a folha de pagamento dos servidores do **Itamaraty** no exterior e o CRM e e-commerce da **Embratel**.
+
+Atuo de ponta a ponta: APIs e back-end com **Node.js (NestJS)** e **TypeScript**, interfaces com **React** e **Next.js**, banco de dados **PostgreSQL** e entrega contínua com **Docker**, **Kubernetes** e **CI/CD**. Também tenho experiência com **PHP/Laravel**, **Java** e arquiteturas **serverless na AWS**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joaolucasxaviergoncalves-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaolucasxaviergoncalves/)
+
+## 🔧 O que já entreguei
+
+- **Performance:** resolvi o gargalo de um relatório massivo de folha de pagamento com geração de PDF via *streaming* de dados.
+- **Serverless:** back-ends orientados a eventos com AWS Lambda, API Gateway, SQS e DynamoDB em uma plataforma SaaS.
+- **Automação:** rotinas *batch* assíncronas que sincronizam dados entre os bancos dos postos no exterior.
+- **OCR:** leitura automática de passaportes (MRZ) integrada aos fluxos de credenciamento.
+- **Segurança:** SSO (Keycloak), controle de acesso por perfil (RBAC), JWT e APIs de auditoria.
+- **Qualidade e DevOps:** pipelines de CI/CD com testes automatizados, SonarQube e varredura de vulnerabilidades (Trivy).
+- **Integrações:** gateways de pagamento, portais imobiliários, Slack, WhatsApp e Telegram.
 
 ## 🛠️ Stack
 
@@ -29,7 +41,7 @@ Construo e modernizo sistemas críticos, plataformas SaaS e soluções corporati
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
 ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?logo=nuxt&logoColor=white)
 
-**Bancos de dados e busca**
+**Dados**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
@@ -39,7 +51,7 @@ Construo e modernizo sistemas críticos, plataformas SaaS e soluções corporati
 ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?logo=elasticsearch&logoColor=white)
 
-**Cloud, DevOps e qualidade**
+**Cloud e DevOps**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?logo=awslambda&logoColor=white)
@@ -52,25 +64,42 @@ Construo e modernizo sistemas críticos, plataformas SaaS e soluções corporati
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?logo=sonarqubeserver&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?logo=keycloak&logoColor=white)
 
+**Práticas:** SOLID · Clean Code · Design Patterns · Testes automatizados · Scrum/Kanban
+
 ## 💼 Experiência
 
-- **Sistemas governamentais críticos:** folha de pagamento de servidores no exterior, geração de relatórios massivos via *streaming* de PDF, rotinas *batch* de sincronização entre bancos, leitura de passaportes (MRZ) por OCR, SSO e controle de acesso por perfil. Stack: NestJS, Next.js, Prisma, PostgreSQL, Docker/Kubernetes, SonarQube e Trivy.
-- **CRM e e-commerce corporativo:** vendas, faturamento, inadimplência, reajustes, relatórios financeiros, checkout e integração com gateways de pagamento. Stack: Java (JAX-RS, JPA, Hibernate), PHP/Laravel e GitLab CI.
-- **SaaS de comunicação interna:** arquitetura serverless e orientada a eventos com AWS Lambda, API Gateway, SQS e DynamoDB, além de integrações com Slack. Stack: Node.js, TypeScript, Vue.js e Nuxt.js.
-- **Plataformas governamentais e ERP SaaS:** APIs REST, filas e jobs assíncronos, SSO com Keycloak, auditoria com Flask e MongoDB, busca com Elasticsearch/Kibana e integração com portais imobiliários.
+**G4F** · Ministério das Relações Exteriores (Itamaraty) · *fev. 2024 – atual*<br>
+Folha de pagamento dos servidores no exterior e Sistema de Acompanhamento de Representações Consulares.<br>
+`Node.js` `NestJS` `AdonisJS` `TypeScript` `Next.js` `React` `Prisma` `PostgreSQL` `Docker` `Kubernetes` `SonarQube` `Trivy`
+
+**innolevels** · Embratel · *jun. 2022 – jan. 2024*<br>
+CRM e e-commerce: vendas, faturamento, inadimplência, reajustes, checkout e gateways de pagamento.<br>
+`Java EE` `JAX-RS` `Hibernate` `PHP` `Laravel` `PostgreSQL` `MySQL` `Docker` `GitLab CI`
+
+**Comunica.in** · Plataforma SaaS de Comunicação Interna · *fev. 2022 – jun. 2022*<br>
+Back-end serverless e orientado a eventos, integrações com Slack e front-end do produto.<br>
+`Node.js` `TypeScript` `AWS Lambda` `API Gateway` `SQS` `DynamoDB` `Vue.js` `Nuxt.js`
+
+**Basis Tecnologia** · Presidência da República · *fev. 2021 – fev. 2022*<br>
+Projetos Federação Mapeada e Converge: APIs REST, filas, SSO e busca de dados.<br>
+`PHP` `Laravel` `React` `Python` `Flask` `Keycloak` `Elasticsearch` `Kibana` `MongoDB` `Oracle`
+
+**OKE** · ERP SaaS para imobiliárias · *ago. 2019 – jan. 2020*<br>
+Publicação automática de imóveis nos portais Zap Imóveis, Viva Real, DF Imóveis e SP Imóveis.<br>
+`PHP` `MySQL` `jQuery` `Bootstrap`
 
 ## 🚀 Projetos em destaque
 
-| Projeto | Descrição | Stack |
+| Projeto | O que demonstra | Stack |
 | --- | --- | --- |
 | [user-login-node-react-ts-typeorm](https://github.com/JoaoLucasXavier/user-login-node-react-ts-typeorm) | Autenticação e autorização com RBAC (usuários, papéis e permissões) | Node.js, TypeScript, TypeORM, MySQL, JWT, React, Docker |
 | [serverless-aws-dynamoDB-and-stream-events](https://github.com/JoaoLucasXavier/serverless-aws-dynamoDB-and-stream-events) | Arquitetura serverless orientada a eventos com DynamoDB Streams | AWS Lambda, API Gateway, DynamoDB, Serverless Framework |
-| [serverless-image-analysis](https://github.com/JoaoLucasXavier/serverless-image-analysis) | Análise de imagens com IA e tradução automática para português | AWS Lambda, Rekognition, Translate |
-| [node-elastic-search-and-kibana](https://github.com/JoaoLucasXavier/node-elastic-search-and-kibana) | API para indexação e busca full-text | Node.js, TypeScript, Elasticsearch, Kibana, Docker |
+| [serverless-image-analysis](https://github.com/JoaoLucasXavier/serverless-image-analysis) | Análise de imagens com IA e tradução automática para português | AWS Lambda, Amazon Rekognition, Amazon Translate |
+| [node-elastic-search-and-kibana](https://github.com/JoaoLucasXavier/node-elastic-search-and-kibana) | API de indexação e busca full-text | Node.js, TypeScript, Elasticsearch, Kibana, Docker |
 | [node-sonar-demo](https://github.com/JoaoLucasXavier/node-sonar-demo) | Qualidade de código e cobertura de testes na pipeline | Jest, SonarCloud, GitHub Actions |
 | [golang-ci-sample](https://github.com/JoaoLucasXavier/golang-ci-sample) | Pipeline de CI com testes em matriz e publicação de imagem Docker | Go, GitHub Actions, Docker Hub |
-| [user-login-node-sequelize-react-mui](https://github.com/JoaoLucasXavier/user-login-node-sequelize-react-mui) | Autenticação full stack com Material UI | Node.js, Sequelize, PostgreSQL, React, MUI |
-| [ambiente-desenvolvimento-docker-...](https://github.com/JoaoLucasXavier/ambiente-desenvolvimento-docker-com-docker-compose-mysql-phpmyadmin-e-redis) | Ambiente Laravel containerizado | Docker Compose, Nginx, PHP-FPM, MySQL, Redis |
+
+Outros projetos: [autenticação com Sequelize e Material UI](https://github.com/JoaoLucasXavier/user-login-node-sequelize-react-mui) · [ambiente Laravel com Docker](https://github.com/JoaoLucasXavier/ambiente-desenvolvimento-docker-com-docker-compose-mysql-phpmyadmin-e-redis) · [boilerplate Laravel + MySQL + Redis](https://github.com/JoaoLucasXavier/laravel-docker-mysql-and-redis)
 
 ## 🎓 Formação
 
@@ -79,4 +108,4 @@ Construo e modernizo sistemas críticos, plataformas SaaS e soluções corporati
 
 ## 📫 Contato
 
-Estou aberto a novas oportunidades como Desenvolvedor Full Stack. Vamos conversar pelo [LinkedIn](https://www.linkedin.com/in/joaolucasxaviergoncalves/).
+Vamos conversar? Me chame no [LinkedIn](https://www.linkedin.com/in/joaolucasxaviergoncalves/).
